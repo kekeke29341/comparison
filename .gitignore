@@ -11,3 +11,10 @@ reduct
 res_pic
 find_common
 exact_result
+# local junk (do not commit build output or editor files)
+.DS_Store
+*.pyc
+__pycache__/
+nohup.out
+*.gch
+a.out
